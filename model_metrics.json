@@ -1,18 +1,11 @@
 {
-  "MAE_C": 0.685,
-  "RMSE_C": 0.892,
-  "false_negatives": 1,
-  "false_positives": 5,
-  "true_positives": 34,
-  "true_negatives": 8,
-  "train_rows": 192,
-  "test_rows": 48,
-  "features": [
-    "Hour",
-    "Tdb \u00b0C",
-    "Tnwb \u00b0C",
-    "Tg \u00b0C",
-    "CAF \u00b0C",
-    "Effective WBGT \u00b0C"
-  ]
+  "reference_c": 28.0,
+  "scenario": "Acclimatized worker performing Moderate work",
+  "mae_c": 0.887,
+  "rmse_c": 1.08,
+  "true_positive": 29,
+  "true_negative": 16,
+  "false_positive": 0,
+  "false_negative": 3,
+  "test_observations": 48
 }
